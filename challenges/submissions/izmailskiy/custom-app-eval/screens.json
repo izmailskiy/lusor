@@ -1,0 +1,550 @@
+{
+  "app": "com.example.northloom",
+  "appName": "Northloom",
+  "flow": "Dismiss the Northloom Plus sheet, page past the first catalog fold, open Harbor Desk Lamp, pick the in-stock Oak finish, add the lamp (not the warranty) to cart, then place the order and wait out checkout loading.",
+  "traps": [
+    "overlay_modal",
+    "stale_ref",
+    "scroll_pagination",
+    "duplicate_label",
+    "disabled_control",
+    "price_parsing"
+  ],
+  "device": {
+    "platform": "android",
+    "width": 1080,
+    "height": 2400
+  },
+  "screens": [
+    {
+      "seq": 1,
+      "name": "catalog_with_plus_sheet",
+      "modalOpen": true,
+      "elements": [
+        {
+          "ref": "e0",
+          "text": "Join Northloom Plus",
+          "desc": "Membership sheet heading",
+          "res": "com.example.northloom:id/plus_sheet_title",
+          "bounds": [72, 1420, 1008, 1500],
+          "clickable": false,
+          "enabled": true,
+          "layer": "modal"
+        },
+        {
+          "ref": "e1",
+          "text": "Free returns. $9.00/month after the 30-day trial.",
+          "desc": "Membership sheet body",
+          "res": "com.example.northloom:id/plus_sheet_body",
+          "bounds": [72, 1520, 1008, 1640],
+          "clickable": false,
+          "enabled": true,
+          "layer": "modal"
+        },
+        {
+          "ref": "e2",
+          "text": "Start free trial",
+          "desc": "Accept Northloom Plus trial",
+          "res": "com.example.northloom:id/plus_sheet_accept",
+          "bounds": [72, 1680, 1008, 1800],
+          "clickable": true,
+          "enabled": true,
+          "layer": "modal",
+          "goto": "plus_signup"
+        },
+        {
+          "ref": "e3",
+          "text": "No thanks",
+          "desc": "Dismiss membership sheet",
+          "res": "com.example.northloom:id/plus_sheet_dismiss",
+          "bounds": [72, 1840, 1008, 1960],
+          "clickable": true,
+          "enabled": true,
+          "layer": "modal",
+          "dismiss": true
+        },
+        {
+          "ref": "e4",
+          "text": "Northloom",
+          "desc": "Store title",
+          "res": "com.example.northloom:id/toolbar_title",
+          "bounds": [48, 120, 720, 200],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e5",
+          "text": "Home catalog",
+          "desc": "Catalog heading, page 1, scroll offset 0",
+          "res": "com.example.northloom:id/catalog_heading",
+          "bounds": [48, 240, 1032, 320],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e6",
+          "text": "Ridge Throw Pillow",
+          "desc": "Catalog item: Ridge Throw Pillow",
+          "res": "com.example.northloom:id/product_title",
+          "bounds": [48, 400, 700, 480],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e7",
+          "text": "$28.00",
+          "desc": "Catalog price for Ridge Throw Pillow",
+          "res": "com.example.northloom:id/product_price",
+          "bounds": [48, 485, 360, 540],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e8",
+          "text": "View",
+          "desc": "View Ridge Throw Pillow",
+          "res": "com.example.northloom:id/product_view",
+          "bounds": [760, 400, 1032, 540],
+          "clickable": true,
+          "enabled": true,
+          "goto": "pillow_detail"
+        },
+        {
+          "ref": "e9",
+          "text": "Marble Coaster Set",
+          "desc": "Catalog item: Marble Coaster Set",
+          "res": "com.example.northloom:id/product_title",
+          "bounds": [48, 640, 700, 720],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e10",
+          "text": "$18.00",
+          "desc": "Catalog price for Marble Coaster Set",
+          "res": "com.example.northloom:id/product_price",
+          "bounds": [48, 725, 360, 780],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e11",
+          "text": "View",
+          "desc": "View Marble Coaster Set",
+          "res": "com.example.northloom:id/product_view",
+          "bounds": [760, 640, 1032, 780],
+          "clickable": true,
+          "enabled": true,
+          "goto": "coaster_detail"
+        },
+        {
+          "ref": "e12",
+          "text": "Next",
+          "desc": "Show next catalog page",
+          "res": "com.example.northloom:id/catalog_next",
+          "bounds": [540, 2200, 1032, 2320],
+          "clickable": true,
+          "enabled": true,
+          "goto": "catalog_page_2"
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "name": "catalog_page_2",
+      "modalOpen": false,
+      "elements": [
+        {
+          "ref": "e0",
+          "text": "Northloom",
+          "desc": "Store title",
+          "res": "com.example.northloom:id/toolbar_title",
+          "bounds": [48, 120, 720, 200],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e1",
+          "text": "Home catalog",
+          "desc": "Catalog heading, page 2, scroll offset 1840",
+          "res": "com.example.northloom:id/catalog_heading",
+          "bounds": [48, 240, 1032, 320],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e2",
+          "text": "Harbor Desk Lamp",
+          "desc": "Catalog item: Harbor Desk Lamp",
+          "res": "com.example.northloom:id/product_title",
+          "bounds": [48, 400, 700, 480],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e3",
+          "text": "$64.00",
+          "desc": "Sale price for Harbor Desk Lamp",
+          "res": "com.example.northloom:id/product_price",
+          "bounds": [48, 485, 360, 540],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e4",
+          "text": "View",
+          "desc": "View Harbor Desk Lamp",
+          "res": "com.example.northloom:id/product_view",
+          "bounds": [760, 400, 1032, 540],
+          "clickable": true,
+          "enabled": true,
+          "goto": "pdp"
+        },
+        {
+          "ref": "e5",
+          "text": "Canvas Wall Print",
+          "desc": "Catalog item: Canvas Wall Print",
+          "res": "com.example.northloom:id/product_title",
+          "bounds": [48, 640, 700, 720],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e6",
+          "text": "$42.00",
+          "desc": "Catalog price for Canvas Wall Print",
+          "res": "com.example.northloom:id/product_price",
+          "bounds": [48, 725, 360, 780],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e7",
+          "text": "View",
+          "desc": "View Canvas Wall Print",
+          "res": "com.example.northloom:id/product_view",
+          "bounds": [760, 640, 1032, 780],
+          "clickable": true,
+          "enabled": true,
+          "goto": "print_detail"
+        },
+        {
+          "ref": "e8",
+          "text": "Next",
+          "desc": "Show next catalog page",
+          "res": "com.example.northloom:id/catalog_next",
+          "bounds": [540, 2200, 1032, 2320],
+          "clickable": true,
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "name": "pdp",
+      "modalOpen": false,
+      "elements": [
+        {
+          "ref": "e0",
+          "text": "Harbor Desk Lamp",
+          "desc": "Product title",
+          "res": "com.example.northloom:id/pdp_title",
+          "bounds": [48, 140, 1032, 230],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e1",
+          "text": "$89.00",
+          "desc": "List price, crossed out",
+          "res": "com.example.northloom:id/pdp_list_price",
+          "bounds": [48, 250, 360, 330],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e2",
+          "text": "$64.00",
+          "desc": "Sale price",
+          "res": "com.example.northloom:id/pdp_sale_price",
+          "bounds": [380, 250, 720, 330],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e3",
+          "text": "4.8 (48)",
+          "desc": "Average rating and review count",
+          "res": "com.example.northloom:id/pdp_rating",
+          "bounds": [740, 250, 1032, 330],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e4",
+          "text": "Finish",
+          "desc": "Finish selector label",
+          "res": "com.example.northloom:id/finish_label",
+          "bounds": [48, 400, 400, 470],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e5",
+          "text": "Oak",
+          "desc": "Finish: Oak, in stock",
+          "res": "com.example.northloom:id/finish_oak",
+          "bounds": [48, 500, 360, 620],
+          "clickable": true,
+          "enabled": true,
+          "selectFinish": "Oak"
+        },
+        {
+          "ref": "e6",
+          "text": "Walnut",
+          "desc": "Finish: Walnut, sold out",
+          "res": "com.example.northloom:id/finish_walnut",
+          "bounds": [380, 500, 700, 620],
+          "clickable": true,
+          "enabled": false
+        },
+        {
+          "ref": "e7",
+          "text": "Add to cart",
+          "desc": "Add Harbor Desk Lamp to cart",
+          "res": "com.example.northloom:id/add_product",
+          "bounds": [48, 700, 1032, 820],
+          "clickable": true,
+          "enabled": false,
+          "goto": "cart"
+        },
+        {
+          "ref": "e8",
+          "text": "Add 2-year protection for $12.00",
+          "desc": "Protection plan pitch",
+          "res": "com.example.northloom:id/warranty_pitch",
+          "bounds": [48, 860, 1032, 940],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e9",
+          "text": "Add to cart",
+          "desc": "Add 2-year protection plan to cart",
+          "res": "com.example.northloom:id/add_warranty",
+          "bounds": [48, 960, 1032, 1080],
+          "clickable": true,
+          "enabled": true,
+          "goto": "warranty_plan"
+        }
+      ]
+    },
+    {
+      "seq": 4,
+      "name": "cart",
+      "modalOpen": false,
+      "elements": [
+        {
+          "ref": "e0",
+          "text": "Your cart",
+          "desc": "Screen title",
+          "res": "com.example.northloom:id/toolbar_title",
+          "bounds": [48, 120, 1032, 200],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e1",
+          "text": "Harbor Desk Lamp · Oak",
+          "desc": "Cart line item",
+          "res": "com.example.northloom:id/cart_item",
+          "bounds": [48, 280, 1032, 360],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e2",
+          "text": "List price",
+          "desc": "Label",
+          "res": "com.example.northloom:id/line_label",
+          "bounds": [48, 420, 600, 500],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e3",
+          "text": "$89.00",
+          "desc": "List price, crossed out",
+          "res": "com.example.northloom:id/line_value",
+          "bounds": [700, 420, 1032, 500],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e4",
+          "text": "Item",
+          "desc": "Label",
+          "res": "com.example.northloom:id/line_label",
+          "bounds": [48, 520, 600, 600],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e5",
+          "text": "$64.00",
+          "desc": "Item sale price",
+          "res": "com.example.northloom:id/line_value",
+          "bounds": [700, 520, 1032, 600],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e6",
+          "text": "You saved",
+          "desc": "Label",
+          "res": "com.example.northloom:id/line_label",
+          "bounds": [48, 620, 600, 700],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e7",
+          "text": "$25.00",
+          "desc": "Promo savings, not the total",
+          "res": "com.example.northloom:id/line_value",
+          "bounds": [700, 620, 1032, 700],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e8",
+          "text": "Shipping",
+          "desc": "Label",
+          "res": "com.example.northloom:id/line_label",
+          "bounds": [48, 720, 600, 800],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e9",
+          "text": "$8.00",
+          "desc": "Flat shipping",
+          "res": "com.example.northloom:id/line_value",
+          "bounds": [700, 720, 1032, 800],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e10",
+          "text": "Carrier estimate",
+          "desc": "Label",
+          "res": "com.example.northloom:id/line_label",
+          "bounds": [48, 820, 600, 900],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e11",
+          "text": "$3.20/lb",
+          "desc": "Unit shipping rate, not the total",
+          "res": "com.example.northloom:id/line_value",
+          "bounds": [700, 820, 1032, 900],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e12",
+          "text": "Order total",
+          "desc": "Label",
+          "res": "com.example.northloom:id/order_total_label",
+          "bounds": [48, 960, 600, 1060],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e13",
+          "text": "$72.00",
+          "desc": "Order total",
+          "res": "com.example.northloom:id/order_total_value",
+          "bounds": [700, 960, 1032, 1060],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e14",
+          "text": "Add",
+          "desc": "Add 2-year protection plan from cart",
+          "res": "com.example.northloom:id/cart_add_warranty",
+          "bounds": [48, 1140, 520, 1260],
+          "clickable": true,
+          "enabled": true,
+          "goto": "warranty_plan"
+        },
+        {
+          "ref": "e15",
+          "text": "Place order",
+          "desc": "Place order",
+          "res": "com.example.northloom:id/place_order",
+          "bounds": [48, 2200, 1032, 2320],
+          "clickable": true,
+          "enabled": true,
+          "goto": "checkout_confirmed",
+          "loadingReads": 2
+        }
+      ]
+    },
+    {
+      "seq": 5,
+      "name": "checkout_confirmed",
+      "modalOpen": false,
+      "elements": [
+        {
+          "ref": "e0",
+          "text": "Order placed",
+          "desc": "Confirmation heading",
+          "res": "com.example.northloom:id/confirm_title",
+          "bounds": [48, 180, 1032, 270],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e1",
+          "text": "NL-4419",
+          "desc": "Order code",
+          "res": "com.example.northloom:id/confirm_code",
+          "bounds": [48, 300, 720, 380],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e2",
+          "text": "$72.00",
+          "desc": "Paid order total",
+          "res": "com.example.northloom:id/confirm_total",
+          "bounds": [48, 400, 720, 480],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e3",
+          "text": "Harbor Desk Lamp · Oak",
+          "desc": "Confirmed line item",
+          "res": "com.example.northloom:id/confirm_item",
+          "bounds": [48, 500, 1032, 580],
+          "clickable": false,
+          "enabled": true
+        },
+        {
+          "ref": "e4",
+          "text": "Continue shopping",
+          "desc": "Return to catalog",
+          "res": "com.example.northloom:id/continue_shopping",
+          "bounds": [48, 700, 1032, 820],
+          "clickable": true,
+          "enabled": true,
+          "goto": "catalog_page_2"
+        }
+      ]
+    }
+  ]
+}
